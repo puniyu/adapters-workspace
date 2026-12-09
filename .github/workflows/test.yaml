@@ -24,7 +24,7 @@ jobs:
           repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
 
       - name: 设置 rust
-        uses: puniyu/setup-rust@dd939827114c0f5b5ef7b910f3cebfcce99c3097 # main
+        uses: puniyu/setup-rust@d180a657fb3255a5fce6664b955229868fabc0e8 # main
         with:
           tools: just
           cache: true
